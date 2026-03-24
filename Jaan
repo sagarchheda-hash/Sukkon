@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>Hello, World!</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+      <h1 class="title">Hello World!</h1>
+      <p id="currentTime"></p>
+      <script src="script.js"></script>
+  </body>
+</html><!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>For You ❤️</title>
+<style>
+    body {
+        font-family: Arial, sans-serif;
+        background: linear-gradient(to right, #ff758c, #ff7eb3);
+        color: white;
+        text-align: center;
+        height: 100vh;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+    .container {
+        background: rgba(0,0,0,0.3);
+        padding: 30px;
+        border-radius: 20px;
+        width: 350px;
+    }
+    button {
+        margin-top: 20px;
+        padding: 10px 20px;
+        border: none;
+        border-radius: 10px;
+        background: white;
+        color: #ff4e7a;
+        font-size: 16px;
+        cursor: pointer;
+    }
+    button:hover {
+        background: #ffe6ec;
+    }
+</style>
+</head>
+<body>
+
+<div class="container">
+    <h2 id="question">Are you ready for something special? 💖</h2>
+    <button onclick="nextQuestion()">Yes ❤️</button>
+</div>
+
+<script>
+let step = 0;
+
+function nextQuestion() {
+    const questions = [
+        "Do you know how special you are to me? 💕",
+        "Do you know you make my life beautiful? 🌸",
+        "Will you always stay with me? 🥺",
+        "Do you promise to keep smiling forever? 😊",
+        "Are you ready for the final message? ❤️"
+    ];
+
+    const finalMessage = "I LOVE YOU SO MUCH ❤️";
+
+    let q = document.getElementById("question");
+
+    if (step < questions.length) {
+        q.innerHTML = questions[step];
+        step++;
+    } else {
+        q.innerHTML = finalMessage;
+        document.querySelector("button").style.display = "none";
+    }
+}
+</script>
+
+</body>
+</html>
